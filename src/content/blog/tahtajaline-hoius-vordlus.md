@@ -2,7 +2,7 @@
 title: "Tähtajaline hoius: võrdlus ja millele tähelepanu pöörata"
 description: "Mis on tähtajaline hoius, kuidas erinevad pankade (nt LHV, Inbank) pakkumised ja millele hoiust valides tähelepanu pöörata. Sisaldab pankade intressimäärade võrdlustabelit."
 pubDate: "2026-07-29"
-updatedDate: "2026-08-23"
+updatedDate: "2026-12-09"
 category: "investeerimine"
 ---
 
@@ -37,23 +37,25 @@ Neid kahte aetakse tihti segamini, kuid need sobivad erinevateks olukordadeks.
 
 Lihtsustatult: kui tead täpselt, millal raha vaja läheb, ja soovid kindlat tootlust, sobib tähtajaline hoius paremini. Kui kogud regulaarselt ja tahad säilitada paindlikkuse raha igal ajal kätte saada, sobib kogumishoius. Osad pangad (nt Bigbank) pakuvad ka paindliku, kuid kõrgema intressiga arvelduskonto-tüüpi toodet — vaata täpsemat võrdlust [artiklist panga valimise kohta](/nutikas-pangandus/milline-pank-sobib-sulle/#kas-pank-maksab-intressi-arvelduskonto-jäägilt).
 
-## Pankade tähtajaliste hoiuste võrdlus (12 kuud)
+## Pankade tähtajaliste hoiuste võrdlus
 
-Alltoodud tabel põhineb Finantsinspektsiooni hoiuste intressibaromeetril (minuraha.ee), mis koondab Eestis tegutsevate pankade 12-kuulise tähtajalise hoiuse intressimäärad. Andmed on koondatud seisuga 21. august 2026 — pangad uuendavad oma määrasid erineval ajal, mistõttu on igal real ka panga enda viimase uuenduse kuupäev.
+Alltoodud tabel näitab Eestis tegutsevate pankade tähtajaliste hoiuste intressimäärasid seisuga 9. detsember 2026. Määrad on kontrollitud pankade juures. Pangad pakuvad sageli erinevaid võimalusi (tähtaeg, summa, tingimused), seega on tabelis iga panga **kõrgeim pakutav määr** ("kuni"); konkreetse tähtaja või summa määr võib olla madalam. Miinimumsummasid ei ole uuesti kontrollitud.
 
-| Pank | Intressimäär | Miinimumsumma | Viimati muudetud |
+| Pank | Intressimäär (kuni) | Miinimumsumma | Seisuga |
 | --- | --- | --- | --- |
-| Holm Bank | 2,70% | 100 € | 09.06.2026 |
-| Bigbank | 2,60% | 500 € | 20.07.2026 |
-| Inbank | 2,50% | 500 € | 22.12.2025 |
-| Coop Pank | 2,25% | 100 € | 09.07.2026 |
-| Citadele | 2,20% | 100 € | 21.08.2026 |
-| LHV | 2,20% | 100 € | 03.07.2026 |
-| Luminor | 2,20% | 100 € | 01.07.2026 |
-| Swedbank | 2,20% | 190 € | 21.07.2026 |
-| SEB | 2,00% | 500 € | 20.07.2026 |
+| Holm Bank | 3,60% | 100 € | 09.12.2026 |
+| Bigbank | 3,55% | 500 € | 09.12.2026 |
+| Inbank | 3,00% | 500 € | 09.12.2026 |
+| Citadele | 3,00% (summadele kuni 10 000 €); tavaliselt 2,60% | 100 € | 09.12.2026 |
+| Coop Pank | 2,70% | 100 € | 09.12.2026 |
+| LHV | 2,70% | 100 € | 09.12.2026 |
+| Swedbank | 2,60% | 190 € | 09.12.2026 |
+| SEB | 2,60% | 500 € | 09.12.2026 |
+| Luminor | 2,50% | 100 € | 09.12.2026 |
 
-*Allikas: [Finantsinspektsiooni hoiuste intressibaromeeter](https://minuraha.ee/et/pangandus/hoiused/hoiuste-intressibaromeeter), minuraha.ee.* Intressimäärad muutuvad pidevalt — mõne panga andmed tabelis võivad olla mitu kuud vanad (nt Inbanki puhul), seega kontrolli enne otsustamist alati kehtivat määra otse baromeetrist või panga enda kodulehelt.
+Luminor pakub lisaks **Reservhoiust** (1,65%), mida saab kergesti arvelduskontole üle kanda — vaata seda [artiklist panga valimise kohta](/nutikas-pangandus/milline-pank-sobib-sulle/#kas-pank-maksab-intressi-arvelduskonto-jäägilt).
+
+*Täiendav allikas: [Finantsinspektsiooni hoiuste intressibaromeeter](https://minuraha.ee/et/pangandus/hoiused/hoiuste-intressibaromeeter), minuraha.ee.* Intressimäärad muutuvad pidevalt ja kampaaniamäärad kehtivad tavaliselt piiratud aja, seega kontrolli enne otsustamist alati kehtivat määra otse panga kodulehelt.
 
 ## LHV, Inbank ja teised — mida veel võrrelda
 

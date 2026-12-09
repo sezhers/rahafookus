@@ -1,5 +1,5 @@
 ---
-title: "Kas tasub pangalt küsida kodulaenu marginaali alandamist? Jah"
+title: "Kodulaenu marginaali alandamine ja refinantseerimine: kas tasub pangalt küsida? Jah"
 description: "Miks tasub oma kodulaenu marginaali panga käest üle küsida, kui see on mõistlik teha ning millised dokumendid ja tingimused aitavad parema pakkumise saada."
 pubDate: "2026-08-26"
 category: "laenud-ja-krediit"
@@ -105,5 +105,7 @@ Selleks, et pank saaks pakkuda parimat võimalikku marginaali, peab ta sinu prae
 ## Kokkuvõte
 
 Kui sinu kodulaen on juba mõnda aega kestnud, sinu sissetulek on stabiilne ja sa oled laenu korralikult teenindanud, on igati mõistlik oma panga käest madalamat marginaali küsida — see ei maksa midagi ega jäta negatiivset märki, kuid võib aastate lõikes tähendada märkimisväärset kokkuhoidu. Halvimal juhul kuuled "ei" ja jätkad samamoodi nagu enne.
+
+Oma numbritega saad variante võrrelda [kodulaenu kalkulaatoris](/laenud-ja-krediit/kodulaenu-kalkulaator/), ning kui tahad aru saada, kuidas Euribor sinu makset mõjutab, loe [Euribori selgitust](/laenud-ja-krediit/euribor-mis-see-on/).
 
 *See artikkel on loodud informatiivsel eesmärgil ja põhineb muuhulgas autori isiklikul kogemusel, ega ole personaalne finantsnõu. Pankade tingimused ja nõuded erinevad ning muutuvad ajas — täpsemat infot tasub alati küsida otse oma pangast.*

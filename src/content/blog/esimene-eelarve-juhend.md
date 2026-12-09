@@ -1,6 +1,6 @@
 ---
-title: "Kuidas koostada oma esimene eelarve: samm-sammult juhend"
-description: "Praktiline samm-sammuline juhend esimese isikliku eelarve koostamiseks — kuidas kaardistada sissetulek, kulud ja seada mõistlikud piirid."
+title: "Eelarve koostamine: kuidas koostada oma esimene eelarve samm-sammult"
+description: "Eelarve koostamine algajale: praktiline samm-sammuline juhend esimese isikliku eelarve koostamiseks — kuidas kaardistada sissetulek, kulud ja seada mõistlikud piirid."
 pubDate: "2026-07-31"
 category: "saastmine-ja-eelarve"
 faq:
@@ -14,7 +14,7 @@ faq:
     answer: "Ei. Alguses piisab ligikaudsest ülevaatest põhikategooriate lõikes. Liigne täpsusele keskendumine võib muuta protsessi tüütuks ja panna sind loobuma — parem on lihtne ja järjepidev süsteem kui täiuslik, kuid koormav tabel."
 ---
 
-Esimese eelarve koostamine tundub tihti hirmutavana, kuid tegelikult on tegemist lihtsa protsessiga, mis annab kiiresti selge ülevaate sinu rahaasjadest.
+Eelarve koostamine tundub esimest korda tihti hirmutavana, kuid tegelikult on tegemist lihtsa protsessiga, mis annab kiiresti selge ülevaate sinu rahaasjadest.
 
 ## Samm 1: kaardista oma sissetulek
 

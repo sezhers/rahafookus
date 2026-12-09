@@ -1,0 +1,329 @@
+---
+// Kodulaenu kalkulaator: võrdleb kahte laenuvarianti (nt oma pank vs. refinantseerimine).
+// Eeldused: annuiteetgraafik, kuumakse, Euribor jääb kogu perioodi jooksul samaks.
+// Kasutusel src/content/blog/kodulaenu-kalkulaator.mdx artiklis.
+---
+
+<div class="kk-calc">
+	<form class="kk-form" onsubmit="return false">
+		<div class="kk-shared">
+			<div class="kk-field">
+				<label for="kk-balance">Laenujääk</label>
+				<div class="kk-input-wrap">
+					<input type="number" id="kk-balance" min="0" step="1000" value="180000" inputmode="decimal" />
+					<span class="kk-suffix">€</span>
+				</div>
+			</div>
+			<div class="kk-field">
+				<label for="kk-euribor">Euribor</label>
+				<div class="kk-input-wrap">
+					<input type="number" id="kk-euribor" min="0" max="15" step="0.1" value="3" inputmode="decimal" />
+					<span class="kk-suffix">%</span>
+				</div>
+				<p class="kk-hint">Eeldame, et see püsib kogu perioodi samal tasemel.</p>
+			</div>
+		</div>
+
+		<div class="kk-variants">
+			<fieldset class="kk-variant" style="--kk-color: #2337ff">
+				<legend>Variant A (nt jään oma panka)</legend>
+				<div class="kk-field">
+					<label for="kk-margin-a">Marginaal</label>
+					<div class="kk-input-wrap">
+						<input type="number" id="kk-margin-a" min="0" max="10" step="0.01" value="1.42" inputmode="decimal" />
+						<span class="kk-suffix">%</span>
+					</div>
+				</div>
+				<div class="kk-field">
+					<label for="kk-term-a">Järelejäänud tähtaeg</label>
+					<div class="kk-input-wrap">
+						<input type="number" id="kk-term-a" min="1" max="40" step="0.5" value="24.5" inputmode="decimal" />
+						<span class="kk-suffix">aastat</span>
+					</div>
+				</div>
+				<div class="kk-field">
+					<label for="kk-costs-a">Ühekordsed kulud</label>
+					<div class="kk-input-wrap">
+						<input type="number" id="kk-costs-a" min="0" step="50" value="0" inputmode="decimal" />
+						<span class="kk-suffix">€</span>
+					</div>
+				</div>
+			</fieldset>
+
+			<fieldset class="kk-variant" style="--kk-color: #c2410c">
+				<legend>Variant B (nt refinantseerin)</legend>
+				<div class="kk-field">
+					<label for="kk-margin-b">Marginaal</label>
+					<div class="kk-input-wrap">
+						<input type="number" id="kk-margin-b" min="0" max="10" step="0.01" value="1.47" inputmode="decimal" />
+						<span class="kk-suffix">%</span>
+					</div>
+				</div>
+				<div class="kk-field">
+					<label for="kk-term-b">Uus tähtaeg</label>
+					<div class="kk-input-wrap">
+						<input type="number" id="kk-term-b" min="1" max="40" step="0.5" value="30" inputmode="decimal" />
+						<span class="kk-suffix">aastat</span>
+					</div>
+				</div>
+				<div class="kk-field">
+					<label for="kk-costs-b">Ühekordsed kulud</label>
+					<div class="kk-input-wrap">
+						<input type="number" id="kk-costs-b" min="0" step="50" value="0" inputmode="decimal" />
+						<span class="kk-suffix">€</span>
+					</div>
+					<p class="kk-hint">Notar, riigilõiv, hindamine, lepingutasu jms.</p>
+				</div>
+			</fieldset>
+		</div>
+	</form>
+
+	<div id="kk-summary" class="kk-summary" aria-live="polite"></div>
+	<div id="kk-results" class="kk-results"></div>
+
+	<h3 class="kk-subtitle">Kuidas Euribori muutus mõjutab igakuist makset?</h3>
+	<div id="kk-sensitivity" class="kk-sensitivity"></div>
+
+	<p class="kk-disclaimer">
+		Arvutus on lihtsustatud hinnang: annuiteetgraafik, kuumakse ja püsiv Euribor kogu perioodi jooksul.
+		Päris laenul arvutatakse makse uuesti iga intressiperioodi alguses ning mõju avaldavad ka pangatasud,
+		kindlustus ja lepingutingimused. Lõplik pakkumine tuleb alati küsida pangalt.
+	</p>
+</div>
+
+<style is:global>
+	.kk-calc {
+		margin: 2rem 0;
+		padding: 1.5rem;
+		border: 1px solid #ddd;
+		border-radius: 12px;
+		background: #fafafa;
+	}
+	.kk-shared {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+		gap: 1.25rem;
+		margin-bottom: 1.25rem;
+	}
+	.kk-variants {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+		gap: 1.25rem;
+	}
+	.kk-variant {
+		margin: 0;
+		padding: 1rem;
+		border: 1px solid #ddd;
+		border-top: 3px solid var(--kk-color);
+		border-radius: 8px;
+		background: #fff;
+		display: grid;
+		gap: 0.9rem;
+	}
+	.kk-variant legend {
+		font-weight: 700;
+		font-size: 0.95rem;
+		padding: 0 0.4rem;
+		color: var(--kk-color);
+	}
+	.kk-field label {
+		display: block;
+		font-weight: 700;
+		font-size: 0.9rem;
+		margin-bottom: 0.3rem;
+	}
+	.kk-input-wrap {
+		display: flex;
+		align-items: center;
+		border: 1px solid #ccc;
+		border-radius: 6px;
+		background: #fff;
+		overflow: hidden;
+	}
+	.kk-input-wrap input {
+		flex: 1;
+		border: none;
+		padding: 0.5rem 0.6rem;
+		font-size: 1rem;
+		min-width: 0;
+	}
+	.kk-input-wrap input:focus {
+		outline: 2px solid var(--accent);
+		outline-offset: -2px;
+	}
+	.kk-suffix {
+		padding: 0 0.6rem;
+		color: #777;
+		font-size: 0.9rem;
+		white-space: nowrap;
+	}
+	.kk-hint {
+		margin: 0.3rem 0 0 0;
+		font-size: 0.8rem;
+		color: #777;
+	}
+	.kk-summary {
+		margin-top: 1.5rem;
+		padding: 0.9rem 1rem;
+		border-radius: 8px;
+		background: #fff;
+		border: 1px solid #e0e0e0;
+		font-size: 1rem;
+		line-height: 1.5;
+	}
+	.kk-summary strong {
+		font-size: 1.1rem;
+	}
+	.kk-results {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+		gap: 1rem;
+		margin-top: 1rem;
+	}
+	.kk-card {
+		padding: 0.9rem 1rem;
+		border-radius: 8px;
+		background: #fff;
+		border: 1px solid #e0e0e0;
+		border-top: 3px solid var(--kk-color);
+	}
+	.kk-card .kk-card-label {
+		display: block;
+		font-size: 0.95rem;
+		margin-bottom: 0.5rem;
+		color: var(--kk-color);
+	}
+	.kk-row {
+		display: flex;
+		justify-content: space-between;
+		gap: 0.75rem;
+		padding: 0.3rem 0;
+		border-top: 1px solid #f0f0f0;
+		font-size: 0.88rem;
+	}
+	.kk-row:first-of-type {
+		border-top: none;
+	}
+	.kk-row dt {
+		color: #777;
+	}
+	.kk-row dd {
+		margin: 0;
+		font-weight: 700;
+		text-align: right;
+	}
+	.kk-subtitle {
+		margin: 1.75rem 0 0.5rem 0;
+		font-size: 1.05rem;
+	}
+	.kk-sensitivity table {
+		width: 100%;
+		margin: 0;
+		font-size: 0.88rem;
+		background: #fff;
+	}
+	.kk-sensitivity tr.kk-current td {
+		font-weight: 700;
+		background: rgba(35, 55, 255, 0.06);
+	}
+	.kk-disclaimer {
+		margin: 1.5rem 0 0 0;
+		font-size: 0.82rem;
+		color: #777;
+		font-style: italic;
+	}
+</style>
+
+<script>
+	function formatEUR(value: number): string {
+		return new Intl.NumberFormat('et-EE', {
+			style: 'currency',
+			currency: 'EUR',
+			maximumFractionDigits: 0,
+		}).format(value);
+	}
+
+	function monthlyPayment(principal: number, annualRatePct: number, years: number): number {
+		const n = Math.round(years * 12);
+		if (n <= 0) return 0;
+		const r = annualRatePct / 1200;
+		if (r === 0) return principal / n;
+		return (principal * r) / (1 - Math.pow(1 + r, -n));
+	}
+
+	function num(id: string): number {
+		const v = parseFloat((document.getElementById(id) as HTMLInputElement).value);
+		return Number.isFinite(v) ? v : 0;
+	}
+
+	function scenario(principal: number, euribor: number, margin: number, years: number, costs: number) {
+		const n = Math.round(years * 12);
+		const payment = monthlyPayment(principal, Math.max(euribor, 0) + margin, years);
+		const interest = payment * n - principal;
+		return { payment, interest, total: payment * n + costs, costs, n };
+	}
+
+	function calculate() {
+		const balance = num('kk-balance');
+		const euribor = num('kk-euribor');
+		const summary = document.getElementById('kk-summary');
+		const results = document.getElementById('kk-results');
+		const sens = document.getElementById('kk-sensitivity');
+		if (!summary || !results || !sens) return;
+
+		const inputs = {
+			a: { margin: num('kk-margin-a'), years: num('kk-term-a'), costs: num('kk-costs-a') },
+			b: { margin: num('kk-margin-b'), years: num('kk-term-b'), costs: num('kk-costs-b') },
+		};
+
+		if (balance <= 0 || inputs.a.years <= 0 || inputs.b.years <= 0) {
+			summary.innerHTML = 'Sisesta laenujääk ja mõlema variandi tähtaeg.';
+			results.innerHTML = '';
+			sens.innerHTML = '';
+			return;
+		}
+
+		const A = scenario(balance, euribor, inputs.a.margin, inputs.a.years, inputs.a.costs);
+		const B = scenario(balance, euribor, inputs.b.margin, inputs.b.years, inputs.b.costs);
+
+		const diff = B.total - balance - (A.total - balance); // kogukulude vahe (B miinus A)
+		const cheaper = diff > 0 ? 'A' : diff < 0 ? 'B' : null;
+		summary.innerHTML = cheaper
+			? `Kogu laenuperioodi peale on <strong>variant ${cheaper}</strong> ligikaudu <strong>${formatEUR(Math.abs(diff))}</strong> odavam (intress ja ühekordsed kulud kokku).`
+			: 'Mõlema variandi kogukulu on praktiliselt sama.';
+
+		const card = (label: string, color: string, s: ReturnType<typeof scenario>) => `
+			<div class="kk-card" style="--kk-color: ${color}">
+				<strong class="kk-card-label">${label}</strong>
+				<dl>
+					<div class="kk-row"><dt>Igakuine makse</dt><dd>${formatEUR(s.payment)}</dd></div>
+					<div class="kk-row"><dt>Intress kokku</dt><dd>${formatEUR(s.interest)}</dd></div>
+					<div class="kk-row"><dt>Ühekordsed kulud</dt><dd>${formatEUR(s.costs)}</dd></div>
+					<div class="kk-row"><dt>Maksed kokku (koos kuludega)</dt><dd>${formatEUR(s.total)}</dd></div>
+				</dl>
+			</div>`;
+		results.innerHTML =
+			card('Variant A', '#2337ff', A) + card('Variant B', '#c2410c', B);
+
+		const levels = [0, 1, 2, 3, 4, 5];
+		const rows = levels
+			.map((e) => {
+				const a = scenario(balance, e, inputs.a.margin, inputs.a.years, 0).payment;
+				const b = scenario(balance, e, inputs.b.margin, inputs.b.years, 0).payment;
+				const current = Math.abs(e - euribor) < 0.5 ? ' class="kk-current"' : '';
+				return `<tr${current}><td>${e}%</td><td>${formatEUR(a)}</td><td>${formatEUR(b)}</td></tr>`;
+			})
+			.join('');
+		sens.innerHTML = `
+			<table>
+				<thead><tr><th>Euribor</th><th>Makse, variant A</th><th>Makse, variant B</th></tr></thead>
+				<tbody>${rows}</tbody>
+			</table>`;
+	}
+
+	const root = document.querySelector('.kk-calc');
+	if (root) {
+		root.querySelectorAll('input').forEach((el) => el.addEventListener('input', calculate));
+		calculate();
+	}
+</script>

@@ -1,12 +1,12 @@
 ---
-title: "Mis on indeksfond ja miks see algajale sobib?"
+title: "Mis on indeksfond? Indeksfondid algajale"
 description: "Selgitame lihtsas keeles, mis on indeksfond, kuidas see toimib, kuidas valida sobiv indeksfond või ETF ning miks paljud algajad ja kogenud investorid eelistavad seda üksikaktsiate valimisele."
 pubDate: "2026-07-29"
 updatedDate: "2026-08-23"
 category: "investeerimine"
 ---
 
-Kui otsid viisi, kuidas investeerida aktsiaturule ilma, et peaksid ise igat ettevõtet analüüsima, on indeksfond tõenäoliselt üks esimesi asju, mida tasub tundma õppida.
+Kui otsid viisi, kuidas investeerida aktsiaturule ilma, et peaksid ise igat ettevõtet analüüsima, on indeksfond tõenäoliselt üks esimesi asju, mida tasub tundma õppida. Allpool selgitame, kuidas indeksfondid töötavad, kuidas indeksfondidesse investeerimist alustada ja kuidas indeksfonde omavahel võrrelda. Kui investeerid regulaarselt, on mõistlik kasutada ka [investeerimiskontot](/investeerimine/investeerimiskonto/), mis lükkab tulumaksu edasi.
 
 ## Mis on indeksfond?
 
@@ -41,7 +41,7 @@ Kui oled otsustanud, et indeksfond on sulle sobiv, tuleb valida konkreetsete pak
 
 Kahtluse korral on mõistlik lähtepunkt laiapõhjaline, madala kulumääraga ja suure fondimahuga globaalne indeksfond või ETF — see annab kohese hajutatuse paljude riikide ja ettevõtete vahel ilma, et peaksid ise üksikuid sektoreid või riike valima.
 
-## Kuidas indeksfondi osta?
+## Kuidas osta indeksfonde?
 
 Indeksfondi (või seda jälgivat ETF-i) saab osta maakleri, panga, või mõne investeerimisplatvormi (nagu <a href="https://lightyear.com/profile/sergei601" target="_blank" rel="noreferrer, noopener">Lightyear</a>) kaudu — samal viisil nagu aktsiat. Paljud investorid kasutavad indeksfonde just regulaarse, automatiseeritud investeerimise jaoks: iga kuu kindel summa samasse fondi, sõltumata sellest, kas turg on parasjagu tõusnud või langenud.
 
