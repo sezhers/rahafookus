@@ -1,6 +1,6 @@
 ---
-title: "Kuidas alustada investeerimisega: algaja teejuht"
-description: "Selge ja praktiline juhend, kuidas alustada investeerimisega Eestis — millest lähtuda, kuhu investeerida esimene raha ja milliseid vigu vältida."
+title: "Investeerimine algajale: kuidas alustada investeerimisega"
+description: "Investeerimine algajale: selge ja praktiline juhend, kuidas alustada investeerimisega Eestis — millest lähtuda, kuhu investeerida esimene raha ja milliseid vigu vältida."
 pubDate: "2026-07-28"
 category: "investeerimine"
 ---
@@ -20,7 +20,7 @@ Enne kui hakkad mõtlema, kuhu oma raha paigutada, tasub üle vaadata mõned põ
 Universaalset vastust pole, aga levinud lähenemine algajale on:
 
 1. **Laiapõhjaline indeksfond.** Fond, mis järgib suurt aktsiaindeksit (nt maailma või USA aktsiaturgu), annab kohe hajutatuse sadade või tuhandete ettevõtete vahel. See on paljude investorite jaoks lihtsaim viis turul osaleda ilma üksikaktsiaid valimata. Näiteks S&P 500.
-2. **Investeerimiskonto kasutamine.** Eestis saab investeerimiskonto süsteemi abil edasi lükata tulumaksu tasumist seni, kuni võtad kontolt rohkem raha välja, kui oled sisse pannud — see on väärtuslik tööriist pikaajalisel investeerimisel.
+2. **[Investeerimiskonto](/investeerimine/investeerimiskonto/) kasutamine.** Eestis saab investeerimiskonto süsteemi abil edasi lükata tulumaksu tasumist seni, kuni võtad kontolt rohkem raha välja, kui oled sisse pannud — see on väärtuslik tööriist pikaajalisel investeerimisel.
 3. **Regulaarne investeerimine (nn "keskmistamine", ingl.k. DCA).** Selle asemel, et proovida tabada "õiget hetke", tasub paljudel juhtudel investeerida väiksemaid summasid regulaarselt — nii väheneb risk, et paned kogu raha turule kehval ajahetkel.
 
 ## Levinumad algaja vead

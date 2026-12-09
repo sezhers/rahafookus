@@ -1,7 +1,8 @@
 ---
-title: "Kohustuslik pensionisammas (II sammas): kuidas see töötab?"
+title: "Kohustuslik kogumispension (II sammas): kuidas see töötab?"
 description: "Selgitame, mis on kohustuslik ehk teine pensionisammas, kuidas seda rahastatakse, mille poolest see erineb kolmandast sambast ning millal ja kuidas sealt raha kätte saab."
 pubDate: "2026-08-23"
+updatedDate: "2026-12-09"
 category: "investeerimine"
 faq:
   - question: "Kas kohustuslik II sammas on ikka veel kohustuslik?"
@@ -42,7 +43,9 @@ Kui sa ise fondi ei vali, suunatakse sissemaksed vaikimisi fondi vastavalt sinu 
 
 ## Millal ja kuidas saab raha kätte?
 
-Tavapäraselt on II samba raha mõeldud kättesaamiseks pensionieas, kas ühekordse väljamaksena, perioodiliste väljamaksetena või pensionikindlustuslepingu kaudu. 2021. aasta reform tõi kaasa täiendava paindlikkuse — teatud tingimustel on võimalik raha kätte saada ka enne pensioniiga, kuid see tähendab ka II pensionisambast lahkumist (küll liitumise võimalusega 10 aasta pärast) ning tulumaksu tasumist kättesaadavalt summalt ja vähendab sinu tulevast pensionitulu.
+Tavapäraselt on II samba raha mõeldud kättesaamiseks pensionieas, kas ühekordse väljamaksena, perioodiliste väljamaksetena või pensionikindlustuslepingu kaudu. 2021. aasta reform tõi kaasa täiendava paindlikkuse — teatud tingimustel on võimalik raha kätte saada ka enne pensioniiga, kuid see tähendab ka II pensionisambast lahkumist (seni liitumise võimalusega 10 aasta pärast, vt allolevat märkust muudatuste kohta) ning tulumaksu tasumist kättesaadavalt summalt ja vähendab sinu tulevast pensionitulu.
+
+**Hiljutised muudatused.** KPMG Baltics'i kokkuvõtte järgi võttis Riigikogu 30. septembril 2026 vastu kogumispensionide seaduse ja maksukorralduse seaduse muudatused, mis muudavad II samba paindlikumaks: II sambaga uuesti liitumise ooteaeg lüheneb 10 aastalt 5 aastale, õigust vara enne pensioniiga välja võtta saab kasutada üks kord (varasema kahe asemel) ning pärast osalist väljavõtmist saab uuesti koguma hakata 5 aasta möödudes. Muudatused jõustuvad 1. novembril 2026, kuid II samba osalisi väljamakseid puudutavad muudatused 1. jaanuaril 2028; mitte kõigi punktide täpne jõustumisaeg ei ole allikast üheselt selge. Enne otsuse tegemist kontrolli kehtivaid tingimusi Pensionikeskuse kodulehelt.
 
 ## Kas tasub II sambaga liituda või sinna jääda?
 

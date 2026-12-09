@@ -1,0 +1,44 @@
+---
+title: "Kodulaenu kalkulaator: võrdle kahte laenupakkumist"
+description: "Tasuta kodulaenu kalkulaator: arvuta igakuine makse ja kogu makstav intress, võrdle oma praegust laenu refinantseerimispakkumisega ning vaata, kuidas Euribori muutus makset mõjutab."
+pubDate: "2026-12-09"
+category: "laenud-ja-krediit"
+faq:
+  - question: "Kuidas kodulaenu igakuine makse arvutatakse?"
+    answer: "Kalkulaator kasutab annuiteetgraafikut: iga kuu makse on sama suur, kuid selle sees muutub osakaal — alguses katab suurem osa maksest intressi, hiljem põhiosa. Intressimäär on Euribor pluss panga marginaal."
+  - question: "Miks Euribori on kalkulaatoris püsivana eeldatud?"
+    answer: "Tulevast Euribori ei tea keegi, seega on lihtsaim ja ausaim viis võrrelda kahte varianti samal eeldusel. Tabel kalkulaatori all näitab lisaks, kui palju makse muutub, kui Euribor on 0% kuni 5%."
+  - question: "Mida tähendab variantide võrdlus, kui tähtajad on erinevad?"
+    answer: "Pikem tähtaeg tähendab madalamat igakuist makset, kuid suuremat intressi kokku. Seetõttu tasub võrrelda just kogukulu (intress pluss ühekordsed kulud), mitte ainult marginaali või kuumakset."
+  - question: "Kas kalkulaator arvestab pangatasusid ja kindlustust?"
+    answer: "Ainult ühekordsed kulud, mille ise sisestad (nt notar, riigilõiv, hindamine). Jooksvaid pangatasusid, kindlustust ja võimalikke lepingutingimuste muudatusi kalkulaator ei arvesta."
+---
+
+import KodulaenuKalkulaator from "../../components/KodulaenuKalkulaator.astro";
+
+Kodulaenu pakkumisi on raske võrrelda, kui üks pank ütleb marginaali, teine kuumakse ja kolmas pikema tähtaja. See kalkulaator võtab sinu laenujäägi ja Euribori ning arvutab kahe variandi igakuise makse, kogu makstava intressi ja ühekordsed kulud.
+
+Vaikimisi on sisestatud minu enda näide [marginaali alandamise artiklist](/laenud-ja-krediit/kodulaenu-marginaali-alandamine/): 180 000 euro suurune jääk, kus **variant A** on oma panga uus marginaal 1,42% järelejäänud ~24,5 aasta peale ja **variant B** refinantseerimine marginaaliga 1,47% uuele 30-aastasele tähtajale. Muuda numbrid enda omadeks.
+
+## Kalkulaator
+
+<KodulaenuKalkulaator />
+
+## Kuidas tulemusi lugeda
+
+- **Igakuine makse** näitab, kui palju sul igas kuus kulub. Pikem tähtaeg alandab seda peaaegu alati.
+- **Intress kokku** on see, mida pangale kogu laenuperioodi jooksul lisaks põhiosale maksad. Siin tulevad kõige suuremad erinevused välja.
+- **Ühekordsed kulud** on näiteks notaritasu, riigilõiv, hindamine või lepingutasu. Refinantseerimisel katavad mõned pangad need ise, teised mitte — küsi.
+- **Kogukulu vahe** ülal kokku võtab intressi ja ühekordsed kulud ning ütleb, kumb variant on odavam.
+
+## Mida näiteandmed õpetavad
+
+Näidisandmetega (Euribor 3%) on variandil A (oma pank, lühem tähtaeg) kogu intressi umbes 32 000 eurot vähem kui variandil B, kuigi B marginaal on mõni sajandik protsenti madalam ja igakuine makse ligikaudu 95 eurot väiksem. Euribori 2,5% juures on vahe ligikaudu 28 000 eurot. Põhjus on lihtne: kui refinantseerid 30 aastaks, algab intressi maksmine pika perioodi peale uuesti.
+
+See ei tähenda, et pikem tähtaeg oleks alati halb valik. Kui sinu eelarve on pingul või suudad vabaks jääva raha paigutada intressist suurema (pärast tulumaksu) tootlusega või kõrgema intressiga võla tagasimaksmiseks, võib madalam kuumakse olla sulle parem. Selle kohta loe lähemalt artiklist [kas tasub pangalt küsida kodulaenu marginaali alandamist](/laenud-ja-krediit/kodulaenu-marginaali-alandamine/).
+
+## Euribori mõju
+
+Tabel kalkulaatori all näitab sama laenu makset Euribori tasemetel 0–5%. Kui tahad aru saada, mis Euribor on ja kuidas see kodulaenu intressi sisse jõuab, loe [Euribori selgitust](/laenud-ja-krediit/euribor-mis-see-on/). Mõistlik on arvestada puhvriga: veendu, et sa saaksid makse tasuda ka siis, kui Euribor on praegusest oluliselt kõrgem.
+
+*See kalkulaator on mõeldud informatiivsel eesmärgil ega ole personaalne finantsnõu ega pangapakkumine. Tegelikud tingimused sõltuvad pangast ja sinu olukorrast.*

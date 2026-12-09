@@ -1,6 +1,6 @@
 ---
 title: "Kuidas osta krüptovaluutat: kust osta ja kuidas seda turvaliselt hoida"
-description: "Kuidas ja kust osta krüptovaluutat Eestis — usaldusväärsed börsid, rahakotid ja praktiline juhend turvaliseks ostmiseks ja hoidmiseks algajale."
+description: "Kuidas ja kust osta krüptovaluutat Eestis 2026. aastal: börsid, MiCA tegevusluba, rahakotid ja praktiline juhend turvaliseks ostmiseks ja hoidmiseks algajale."
 pubDate: "2026-08-03"
 category: "krypto"
 faq:
@@ -46,6 +46,6 @@ Enamik algajaid ostab krüptovaluutat mõne tuntud krüptobörsi kaudu, mis või
 
 ## Kokkuvõte
 
-Krüptovaluuta ostmine ise on tänapäeval lihtne, kuid turvaline hoidmine nõuab teadlikkust rahakottide, taastevõtmete ja börside riskidest. Mida suurem summa, seda rohkem tasub investeerida ka aega ja hoolt selle turvalisse hoidmisse.
+Krüptovaluuta ostmine ise on tänapäeval lihtne, kuid turvaline hoidmine nõuab teadlikkust rahakottide, taastevõtmete ja börside riskidest. Mida suurem summa, seda rohkem tasub investeerida ka aega ja hoolt selle turvalisse hoidmisse. Ära unusta ka makse: krüptokasum tuleb Eestis deklareerida — vaata [krüptovaluuta maksustamist Eestis](/krypto/kruptovaluuta-maksustamine-eestis/).
 
 *See artikkel on loodud informatiivsel ja hariduslikul eesmärgil ega ole personaalne investeerimis- ega turvanõustamine. Krüptovaluutadega kaasneb kõrge risk, sealhulgas võimalus kaotada osa või kogu investeeritud raha.*
